@@ -12,10 +12,10 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        "service_axbtt7a",  // Replace with your EmailJS Service ID
-        "template_1ziboq3",  // Replace with your EmailJS Template ID
+        "service_q5ibs6n",  // Replace with your EmailJS Service ID
+        "template_a22p4ds",  // Replace with your EmailJS Template ID
         form.current,
-        "Rz7W9pVF0HdDryNNL"  // Replace with your EmailJS Public Key
+        "s05a47HYcb8gV7ZfF"  // Replace with your EmailJS Public Key
       )
       .then(
         () => {
@@ -56,8 +56,8 @@ const Contact = () => {
 
       {/* Section Title */}
       <div className="text-center mb-16">
-        <h2 className="text-4xl font-bold text-white">CONTACT</h2>
-        <div className="w-32 h-1 bg-purple-500 mx-auto mt-4"></div>
+        <h2 className="text-5xl sm:text-5xl  text-white">&lt; CONTACT /&gt;</h2>
+        <div className="w-40 h-1 bg-purple-500 mx-auto mt-8"></div>
         <p className="text-gray-400 mt-4 text-lg font-semibold">
           I’d love to hear from you—reach out for any opportunities or questions!
         </p>
